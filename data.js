@@ -68,7 +68,7 @@ export const educationData = [
 
 export const contactData = {
     email: "kevsdlcruz1012@gmail.com",
-    phone: "097618899852",
+    phone: "09761899852",
     socials: [
         { name: "LinkedIn", link: "https://www.linkedin.com/in/kevin-angel-dela-cruz-68b524409/" },
         { name: "GitHub",   link: "https://github.com/kevin120i" },
