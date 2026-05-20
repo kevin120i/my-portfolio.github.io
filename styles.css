@@ -616,19 +616,103 @@ footer {
 
 /* ── RESPONSIVE ──────────────────────────────────────────────*/
 @media (max-width: 900px) {
-    .word-hey   { font-size: 12vw; top: 19vh; }
-    .word-there { font-size: 12vw; top: 19vh; }
-    .name-block span { font-size: 13vw; }
-    .title-block { display: none; }
-    .right-desc  { display: none; }
-    .project-card { grid-template-columns: 1fr; gap: 2rem; }
-    .timeline-row { grid-template-columns: 1fr; gap: 0.75rem; }
-    .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
-    .nav-links { display: none; }
+    /* Move the background greeting higher and adjust the gap */
+    .word-hey {
+        font-size: 15vw;
+        top: 12vh;
+        right: 50%;
+        padding-right: 1.5vw;
+    }
+
+    .word-there {
+        font-size: 15vw;
+        top: 12vh;
+        left: 50%;
+        padding-left: 1.5vw;
+    }
+
+    /* Push portrait to background and make it shorter to avoid button overlap */
+    .portrait-wrap {
+        height: 55vh;
+        z-index: 1; /* Crucial: Puts image behind text so buttons are always clickable */
+    }
+
+    /* Move Name Block to the top half of the screen */
+    .name-block {
+        top: 25vh;
+        bottom: auto;
+        z-index: 5; /* Brings text to the very front */
+    }
+
+        .name-block span {
+            font-size: 14vw;
+        }
+
+    /* Move Buttons right under the name */
+    .cta-group {
+        top: 48vh;
+        bottom: auto;
+        z-index: 5; /* Brings buttons to the front */
+    }
+
+    /* Hide secondary elements to keep the small phone screen clean */
+    .title-block {
+        display: none;
+    }
+
+    .right-desc {
+        display: none;
+    }
+
+    .status-pill {
+        display: none;
+    }
+
+    /* General mobile grid fixes for below-fold content */
+    .project-card {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .timeline-row {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
 }
+
 @media (max-width: 560px) {
-    .section { padding: 5rem 5%; }
-    .word-hey, .word-there { font-size: 14vw; top: 18vh; }
-    .name-block span { font-size: 15vw; }
-    .cta-group { flex-direction: column; align-items: flex-start; }
+    .section {
+        padding: 5rem 5%;
+    }
+
+    /* Fine-tune specific placements for phone screens */
+    .portrait-wrap {
+        height: 50vh;
+    }
+
+    .word-hey, .word-there {
+        font-size: 17vw;
+        top: 10vh;
+    }
+
+    .name-block {
+        top: 20vh;
+    }
+
+    /* Stack buttons vertically on small phones so they don't run off the screen */
+    .cta-group {
+        top: 42vh;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
 }
