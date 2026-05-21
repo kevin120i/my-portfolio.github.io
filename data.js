@@ -6,27 +6,30 @@ export const skillsData = [
     {
         category: "Programming Languages",
         items: [
+            { name: "C#",               level: 85 },
             { name: "Python",           level: 80 },
-            { name: "C# (.NET)",        level: 75 },
-            { name: "Kotlin",           level: 72 },
-            { name: "JavaScript",       level: 85 },
-            { name: "SQL",              level: 78 }
+            { name: "Kotlin",           level: 75 },
+            { name: "PHP",              level: 70 },
+            { name: "Dart",             level: 70 }
         ]
     },
     {
-        category: "Frameworks & Ecosystems",
+        category: "Frameworks",
         items: [
-            { name: "Jetpack Compose",   level: 70 },
-            { name: "Entity Framework",  level: 68 },
-            { name: "Node.js",           level: 80 }
+            { name: "ASP.NET Web API / .NET Core", level: 80 },
+            { name: "Flutter",          level: 75 },
+            { name: "React Native",     level: 70 },
+            { name: "CodeIgniter",      level: 65 }
         ]
     },
     {
-        category: "Databases & Tools",
+        category: "Tools, DB & Concepts",
         items: [
-            { name: "MS Access",         level: 72 },
-            { name: "MySQL / Localhost", level: 82 },
-            { name: "Git & GitHub",      level: 88 }
+            { name: "MySQL",            level: 85 },
+            { name: "Git & GitHub",     level: 80 },
+            { name: "RESTful API Design", level: 85 },
+            { name: "N-Tier Architecture",level: 80 },
+            { name: "Computer Vision / ML",level: 75 }
         ]
     }
 ];
@@ -34,15 +37,32 @@ export const skillsData = [
 export const projectsData = [
     {
         title: "Guardian-Drive",
-        subtitle: "Real-Time Driver Drowsiness & Distraction Detection",
-        description: "An offline, native Android edge-computing solution engineered to enhance public utility vehicle safety by actively monitoring driver attentiveness.",
+        subtitle: "Real-Time Driver Drowsiness & Distraction Detection System",
+        description: "Capstone Project Lead & Mobile Developer. An offline, native Android edge-computing solution engineered to actively monitor driver attentiveness.",
         highlights: [
-            "Utilizes Google MediaPipe Face Landmarker for real-time 3D spatial kinematics tracking.",
-            "Implements edge processing models (1D-CNN) to compute Ear Aspect Ratio (EAR) and Head Pose Estimation.",
-            "Engineered intelligent processing logic: keeps drowsiness tracking continuously active while dynamically gating distraction alerts at lower speeds.",
-            "Features face recognition and a local database to log trip performance and profile registers directly on localhost."
+            "Successfully completed the core offline AI algorithm integrating Google MediaPipe Face Landmarker and 1D-CNN to process 3D spatial kinematics."
         ],
-        tags: ["Kotlin", "Jetpack Compose", "MediaPipe", "1D-CNN", "Localhost DB"]
+        tags: ["Kotlin", "MediaPipe", "1D-CNN", "3D Kinematics", "Computer Vision"]
+    },
+    {
+        title: "Social Media Application",
+        subtitle: "Full-Stack N-Tier Web Application",
+        description: "A comprehensive social media platform enabling user posts, real-time threads, direct messages, and a friend network management system.",
+        highlights: [
+            "Built a full-stack social media platform where users can publish posts, reply to threads, send real-time direct messages, and manage a friend network.",
+            "Separated presentation, application logic, and data management layers to ensure modularity, security, and maintainability of the codebase."
+        ],
+        tags: ["ASP.NET Web API", "C#", "REST API", "N-Tier", "MySQL"]
+    },
+    {
+        title: "Coffee Shop POS",
+        subtitle: "Cross-Platform Mobile Point of Sale System",
+        description: "A fluid, responsive mobile POS application tailored for café environments, designed to streamline order processing, inventory tracking, and sales analytics.",
+        highlights: [
+            "Developed a highly responsive tablet and mobile user interface using React Native to ensure seamless cross-platform compatibility.",
+            "Integrated secure RESTful APIs to handle dynamic menu configurations, real-time transaction processing, and digital receipt generation."
+        ],
+        tags: ["React Native", "JavaScript", "REST API", "Mobile UI", "SQL"]
     },
     {
         title: "Salon Reservation Platform",
@@ -60,18 +80,17 @@ export const projectsData = [
 export const educationData = [
     {
         degree: "Bachelor of Science in Computer Science",
-        school: "ICI College, Santa Maria, Bulacan",
-        timeline: "2023 — Present",
-        details: "Currently in third year, focusing on computer science foundations, architectural design logic, database manipulation, and systems engineering. Building standalone applications that target real-world user performance."
+        school: "Immaculate Conception I - College, Bulacan",
+        timeline: "Expected Graduation: 05/2027",
+        details: "Currently focusing on software development, RESTful API integration, mobile development, and machine learning-based applications."
     }
 ];
 
 export const contactData = {
     email: "kevsdlcruz1012@gmail.com",
-    phone: "09761899852",
+    phone: "099761899852",
     socials: [
         { name: "LinkedIn", link: "https://www.linkedin.com/in/kevin-angel-dela-cruz-68b524409/" },
-        { name: "GitHub",   link: "https://github.com/kevin120i" },
-        { name: "Facebook", link: "https://facebook.com/kevin012k" }
+        { name: "GitHub",   link: "https://github.com/kevinl20i" }
     ]
 };

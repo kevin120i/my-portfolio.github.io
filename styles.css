@@ -617,19 +617,8 @@ footer {
 /* ── RESPONSIVE ──────────────────────────────────────────────*/
 @media (max-width: 900px) {
     /* Move the background greeting higher and adjust the gap */
-    .word-hey {
-        font-size: 15vw;
-        top: 12vh;
-        right: 50%;
-        padding-right: 1.5vw;
-    }
-
-    .word-there {
-        font-size: 15vw;
-        top: 12vh;
-        left: 50%;
-        padding-left: 1.5vw;
-    }
+    .word-hey   { font-size: 15vw; top: 12vh; right: 50%; padding-right: 1.5vw; }
+    .word-there { font-size: 15vw; top: 12vh; left: 50%; padding-left: 1.5vw; }
 
     /* Push portrait to background and make it shorter to avoid button overlap */
     .portrait-wrap {
@@ -643,10 +632,7 @@ footer {
         bottom: auto;
         z-index: 5; /* Brings text to the very front */
     }
-
-        .name-block span {
-            font-size: 14vw;
-        }
+    .name-block span { font-size: 14vw; }
 
     /* Move Buttons right under the name */
     .cta-group {
@@ -656,63 +642,30 @@ footer {
     }
 
     /* Hide secondary elements to keep the small phone screen clean */
-    .title-block {
-        display: none;
-    }
-
-    .right-desc {
-        display: none;
-    }
-
-    .status-pill {
-        display: none;
-    }
+    .title-block { display: none; }
+    .right-desc  { display: none; }
+    .status-pill { display: none; }
 
     /* General mobile grid fixes for below-fold content */
-    .project-card {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    .timeline-row {
-        grid-template-columns: 1fr;
-        gap: 0.75rem;
-    }
-
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-    }
-
-    .nav-links {
-        display: none;
-    }
+    .project-card { grid-template-columns: 1fr; gap: 2rem; }
+    .timeline-row { grid-template-columns: 1fr; gap: 0.75rem; }
+    .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .nav-links { display: none; }
 }
 
 @media (max-width: 560px) {
-    .section {
-        padding: 5rem 5%;
-    }
-
+    .section { padding: 5rem 5%; }
+    
     /* Fine-tune specific placements for phone screens */
-    .portrait-wrap {
-        height: 50vh;
-    }
-
-    .word-hey, .word-there {
-        font-size: 17vw;
-        top: 10vh;
-    }
-
-    .name-block {
-        top: 20vh;
-    }
-
+    .portrait-wrap { height: 50vh; }
+    .word-hey, .word-there { font-size: 17vw; top: 10vh; }
+    .name-block { top: 20vh; }
+    
     /* Stack buttons vertically on small phones so they don't run off the screen */
-    .cta-group {
-        top: 42vh;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
+    .cta-group { 
+        top: 42vh; 
+        flex-direction: column; 
+        align-items: flex-start; 
+        gap: 1rem; 
     }
 }
